@@ -41,7 +41,7 @@ export const certifications: Certification[] = [
     energy: 'ai',
   },
   {
-    title: 'CEH V13 Track — Ethical Hacking & Cyber Security Specialisation',
+    title: 'CEH V12 Track — Ethical Hacking & Cyber Security Specialisation',
     issuer: 'Skills Uprise',
     meta: 'Six-month programme · from January 2026',
     kind: 'training',

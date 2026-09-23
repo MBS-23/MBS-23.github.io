@@ -157,7 +157,7 @@ the visitor in a grid.
 | `recognition` | awarded for performance, not attendance |
 
 Letters live in their own `letters` array. This separation is the reason the site can never
-imply an exam was passed when a course was attended — CEH v13 in particular is a training
+imply an exam was passed when a course was attended — CEH V12 in particular is a training
 track.
 
 ---
@@ -244,7 +244,7 @@ These are deliberate. Please keep them.
 - **Training is labelled as training.** The CyberGuide Telugu *SOC with AI L2/L3*
   programme and the *Amroha Police* government internship are two separate things and
   must never be merged into one entry.
-- CEH v13 is a **training track**, never "CEH certified".
+- CEH V12 is a **training track**, never "CEH certified".
 - Security work is described as authorised, lab or educational.
 - Prompt engineering and vibe coding are positioned as **intermediate**.
 

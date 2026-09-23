@@ -34,7 +34,7 @@ export const experience: Role[] = [
       'Built the PICO Key as a team — a Pico-based device for remote laptop control.',
       'Handled customer and doubt support, and designed certificates for the programme.',
     ],
-    proof: 'Selected after a résumé shortlist following the six-month CEH V13 specialisation.',
+    proof: 'Selected after a résumé shortlist following the six-month CEH V12 specialisation.',
   },
   {
     id: 'cyberguide',
