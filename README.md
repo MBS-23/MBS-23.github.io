@@ -1,6 +1,6 @@
 # Bala Sunil Podugu · Portfolio
 
-[Watch the introduction](https://mbs-23.github.io/) · [Explore the projects](https://mbs-23.github.io/projects/) · [View my timeline](https://mbs-23.github.io/timeline/)
+[Watch the introduction](https://bala-sunil-podugu.vercel.app/) · [Explore the projects](https://bala-sunil-podugu.vercel.app/projects/) · [View my timeline](https://bala-sunil-podugu.vercel.app/timeline/)
 
 I completed a Cybersecurity Analyst internship at Skills Uprise Spectranox from February to August 2026. I now build independent software projects and mentor student teams as CEO of Project Veltrax. I’m open to full-time roles in software development, security operations and technical support, as well as freelance work.
 
