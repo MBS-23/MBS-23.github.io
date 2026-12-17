@@ -62,7 +62,7 @@ export const education = [
     year: '2022',
     degree: 'B.Tech — Artificial Intelligence & Machine Learning',
     org: 'SASI Institute of Technology and Engineering',
-    result: 'CGPA 8/10',
+    result: '8.04 / 10 CGPA',
     note: 'No backlogs across the four-year B.Tech journey. Authored the class-wide DAA notes.',
   },
   {

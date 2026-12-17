@@ -9,7 +9,7 @@
  *     node scripts/audit-tokens.mjs
  */
 
-import { readFileSync, readdirSync } from 'node:fs'
+import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -28,16 +28,7 @@ const BUILTIN = new Set([
 
 const PREFIXES = ['text', 'bg', 'border', 'fill', 'stroke', 'divide', 'ring', 'outline', 'from', 'via', 'to', 'decoration', 'shadow', 'accent', 'caret', 'placeholder']
 
-const files = []
-const walk = (dir) => {
-  for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    const full = join(dir, entry.name)
-    if (entry.isDirectory()) walk(full)
-    else if (/\.tsx?$/.test(entry.name)) files.push(full)
-  }
-}
-walk(SRC)
-
+import {files} from './app-files.mjs'
 const problems = []
 
 for (const file of files) {

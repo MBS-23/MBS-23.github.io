@@ -1,0 +1,146 @@
+#education{padding:clamp(55px,7vw,130px) var(--pad);background:linear-gradient(135deg,#171312,#080809 70%)}
+#education small,.projectFocus small,.project .projectType{color:#ffac82}
+.academic{display:grid;grid-template-columns:18% 1fr auto;gap:2vw;align-items:center;border-top:1px solid #ffffff30;padding:32px 0}
+.academic h3{font-size:clamp(22px,2.15vw,38px);letter-spacing:-.03em;line-height:1.12}
+.academic p,.classNotes{color:#c5c0bb;font-size:clamp(16px,1.23vw,22px);margin:8px 0 0}
+.academic strong{font:400 clamp(21px,2.6vw,52px) Anton,sans-serif;color:#fbb598}
+.classNotes{margin-left:calc(18% + 2vw);padding-top:1em;border-top:1px solid #fff3}
+#supraja{padding-top:clamp(70px,10vw,170px);display:grid;grid-template-columns:45% 1fr;gap:6%}
+#supraja h2{font-size:clamp(40px,6.3vw,120px);line-height:1}
+#supraja p{font-size:clamp(17px,1.4vw,23px);margin:10px 0 28px}
+#supraja a,.featureText a{border-bottom:1px solid #ff765f;padding-bottom:4px}
+.projectShot{display:block;aspect-ratio:1.62;width:100%;border-radius:14px;overflow:hidden;background:#070a11;container-type:inline-size;position:relative;border:1px solid #fff2}
+.projectShot img,.featureShot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
+.project:hover img{transform:scale(1.035)}
+.projectShot.mark,.projectShot.suprajaMark{display:grid;place-items:center;background:radial-gradient(ellipse,#17334d,#050810 82%)}
+.projectShot.suprajaMark{background:#f1eee4}
+.projectShot.mark img,.projectShot.suprajaMark img{width:75%;height:auto;object-fit:contain}
+.project .projectType{margin:18px 0 12px}
+.project h3{margin:0 0 14px;line-height:1.12}
+.projectShot.plot{background:linear-gradient(120deg,#1b242f,#080c10);display:flex;flex-direction:column;justify-content:center;gap:9%;padding:6%;color:#fff}
+.plot.accuracy{background:linear-gradient(110deg,#291722,#130e19)}
+.plot b{font:500 5cqw/1.1 Kanit,sans-serif}
+.plot span{display:flex;justify-content:space-between;font:400 4.5cqw/1.1 Kanit,sans-serif}
+.plot span strong,.galleryPanel .plot span strong{font:500 4.5cqw/1.1 Kanit,sans-serif;text-transform:none}
+.plot i{display:block;height:2cqw;background:#93a3bf55;border-radius:1cqw;margin-top:1.7cqw;min-width:1px;transform-origin:left}
+.plot div:last-child i{background:#5ee6ca}.accuracy div:last-child i{background:#ff8668}
+.cinema .galleryPanel{padding:0;overflow:hidden;justify-content:center;background:#050609}
+.cinema .galleryPanel .projectShot{height:100%;border:0}
+.cinema .workScreen{width:min(51vw,77svh);left:auto;right:9%;top:21%;padding:1%;border:0;background:none}
+.cinema .workScreen .projectShot{margin-top:12px}
+.cinema .wide{object-fit:contain;mask-image:linear-gradient(transparent,#000 7%,#000 93%,transparent)}
+.projectFocus{display:grid;grid-template-columns:minmax(0,1.65fr) 1fr;gap:4vw;align-items:center;margin:48px 0 64px}
+.featureShot{width:100%;aspect-ratio:1.62;display:block;border-radius:14px;overflow:hidden;background:#0d1321;position:relative;border:1px solid #ffffff26}
+.featureShot img{object-fit:contain;object-position:center}
+.featureShot svg{position:absolute;right:12px;bottom:12px;color:white;background:#06060bd9;padding:9px;border-radius:50%}
+.featureText h3{font-size:clamp(32px,4vw,75px);margin:18px 0;line-height:1.05}
+.featureText p{font-size:clamp(16px,1.25vw,22px);color:#d6d3cd}
+.viewTabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.viewTabs button{border:1px solid #ffffff38;padding:9px 13px;font:14px/1.4 Kanit,sans-serif;border-radius:25px;min-height:42px}
+.viewTabs button[aria-pressed=true]{background:#ffab83;color:#150b07}
+.projectFocus dialog{margin:auto;width:min(97vw,1380px);color:#fff;max-height:96dvh;background:#0b0d12;padding:14px;border-radius:17px;overscroll-behavior:contain}
+.projectFocus dialog::backdrop{background:#030303ed}
+.projectFocus dialog>div:first-child{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.projectFocus dialog>div:first-child button{padding:9px}
+.projectFocus dialog img{width:100%;max-height:69dvh;object-fit:contain}
+.projectFocus .imagePan{max-height:62dvh;overflow:auto;overscroll-behavior:contain}
+.projectFocus .imagePan img{max-height:62dvh}
+.projectFocus .zoomed img{max-width:none;width:max(1150px,155%);max-height:none}
+.projectFocus .zoomBtn{white-space:nowrap;color:#ffad84;margin-left:auto}
+.projectFocus dialog>div:first-child b{font-size:clamp(13px,2vw,21px);line-height:1.25}
+.projectFocus dialog .viewTabs{margin:16px 0 0;justify-content:center}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:760px){
+ .academic{grid-template-columns:1fr auto;gap:14px}
+ .academic>div{grid-column:1/-1;grid-row:2}
+ .classNotes{margin-left:0}
+ #supraja,.projectFocus{grid-template-columns:1fr;gap:32px}
+ #supraja h2{font-size:min(13vw,63px)}
+ .projectFocus{margin:28px 0 46px;gap:20px}
+ .projectFocus dialog{padding:9px}
+ .cinema .workScreen{width:89%;right:5.5%;top:32%;transform:none}
+
+}
+@media(prefers-reduced-motion:no-preference){
+ @keyframes revealScene{from{clip-path:inset(0 100% 0 0);opacity:.5}to{clip-path:inset(0);opacity:1}}
+ @keyframes emerge{from{opacity:0;transform:perspective(700px) rotateX(9deg) translateY(25px)}to{opacity:1;transform:none}}
+ @keyframes bench{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+ .filmStage,.takeScene,.featureShot img{animation:revealScene .48s cubic-bezier(.25,.8,.3,1) both}
+ .lockHub b,.clockFace,dialog[open],.yearStory{animation:emerge .48s both}
+ .workScreen .plot i,.galleryPanel[aria-pressed=true] .plot i{animation:bench 1s .2s both}
+}
+@media(prefers-reduced-motion:reduce){.clockHand,.rearStage,.projectShot img{transition:none}}
+.stellar,.horizon{background:radial-gradient(ellipse at 50% 54%,#692017 0,#250c0c 26%,#070508 64%,black);overflow:hidden}
+.stellar .sceneHead{top:11%}
+.stellar .sceneHead h2{font-size:min(5svh,8vw)}
+.rearStage{position:absolute;inset:33% 0 25%;z-index:2;transition:inset 1.15s cubic-bezier(.18,.82,.2,1);pointer-events:none}
+.rearStage.watching{inset:56% 0 11%}
+.rearFigure{height:100%;width:100%;position:relative;display:grid;place-items:center}
+.rearFigure .coatShape{height:100%;width:auto;position:absolute;filter:drop-shadow(0 0 15px #fc44173a);-webkit-box-reflect:below -3% linear-gradient(transparent 79%,#fff3)}
+.cinema .rearFigure video.wide{height:145%;width:auto;max-width:none;inset:auto;mix-blend-mode:screen;mask-image:radial-gradient(ellipse,#000 53%,transparent 73%)}
+.toolRing,.lightTrail{position:absolute;left:50%;top:54%;width:min(88vw,135svh);height:65svh;translate:-50% -50%;perspective:1050px}
+.lightTrail{width:min(80vw,113svh);height:39svh;transform:rotate(-18deg);border-radius:50%;border:1px solid #ff563888;border-top:2px solid #ffb7a3;box-shadow:0 -3px 14px #ff302aa1,inset 0 3px 12px #f9342a6b}
+.lightTrail.second{transform:rotate(24deg);opacity:.48}
+.stellar .toolRing button{position:absolute;width:clamp(42px,min(11vw,11svh),142px);aspect-ratio:1;display:grid;place-items:center;align-content:center;gap:5%;color:#eee9e7;border-radius:15%;background:linear-gradient(135deg,#302e34,#09080c 84%);border:1px solid #bd867c94;box-shadow:4px 6px #260f10,6px 7px #f4533e5e,0 12px 32px #0009;transition:top .09s linear,left .09s linear,transform .09s linear;container-type:inline-size}
+.toolRing button svg{width:44cqw;height:44cqw;filter:drop-shadow(0 3px 8px #fff2)}
+.toolRing button span{font:500 11cqw/1.05 Kanit,Arial;text-align:center;max-width:90cqw}
+.toolRing button[aria-pressed=true],.toolRing button:hover{border-color:#ffe7ba;box-shadow:0 0 30px #f53f21b8}
+.horizon{background:radial-gradient(ellipse at 50% 70%,#873d1b 0,#321509 20%,#0c0606 53%,#040305)}
+.clockArch{position:absolute;top:14%;left:50%;translate:-50%;width:min(110vw,72svh);aspect-ratio:2}
+.clockArch>svg{width:100%;height:100%;overflow:visible;clip-path:inset(-1% -6% -4%)}
+.clockHand{transform-origin:400px 46px;transition:rotate .86s cubic-bezier(.24,.79,.25,1);filter:drop-shadow(0 0 9px #ff3500)}
+.pinLock,.clockArch button{position:absolute;translate:-50% -50%;color:#f4bd85}
+.pinLock{display:grid;place-items:center;top:11.5%;left:50%;background:#20120c;border:1px solid;border-radius:50%;height:16%;aspect-ratio:1;box-shadow:0 0 30px #fb622f88}
+.pinLock svg{width:48%;height:48%}
+.clockArch button{font:400 min(5.5vw,4.5svh)/1 Anton,sans-serif;min-height:44px;padding:4px}
+.clockArch button[aria-pressed=true]{text-shadow:0 0 14px #ff4d2d;color:white}
+.historyCaption{position:absolute;left:var(--edge);bottom:16%;width:36%;z-index:3}
+.historyCaption h2{margin:12px 0;font-size:clamp(24px,4vw,88px);text-wrap:balance}
+.historyCaption p{font-size:clamp(15px,1.2vw,23px);margin:0;color:#efd8cd}
+.historyCaption small{color:#f8b379}
+@media(max-aspect-ratio:1/1){
+ .stellar .sceneHead{top:16%}
+ .toolRing{height:57svh;top:55%}
+ .rearStage{inset:36% 0 26%}
+ .rearStage.watching{inset:49% 0 29%}
+ .historyCaption{width:92%;left:4%;text-align:center;bottom:12%}
+ .historyCaption h2{font-size:min(5.8vw,3.4svh);margin:5px 0}
+ .historyCaption p{margin:auto;font-size:clamp(12px,1.68svh,17px);line-height:1.28;max-width:44ch}
+ .clockArch{top:17%;width:min(105vw,57svh)}
+ .toolRing button span{display:none}
+ .toolRing button svg{width:56cqw;height:56cqw}
+}
+@media(prefers-reduced-motion:no-preference){
+ @keyframes trailSpin{to{rotate:360deg}}
+ @keyframes archRise{from{opacity:0;transform:translateY(-20%) scale(.85)}to{opacity:1;transform:none}}
+ .lightTrail{animation:trailSpin 5s linear infinite}
+ .second{animation-direction:reverse}
+ .clockArch,.historyCaption,.stellar .toolRing{animation:archRise .7s ease-out both}
+}
+#brief{display:grid;position:relative;grid-template-columns:45% minmax(0,1fr);gap:3.5%;padding:0 var(--pad) 0 0;background:radial-gradient(ellipse at 16% 35%,#264660,#0e141c 49%,#090a0e);min-height:100svh;align-items:center}
+.duskFilm{position:sticky;top:0;align-self:start;height:100svh;overflow:hidden}
+.duskFilm video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;mask-image:linear-gradient(90deg,black 64%,transparent)}
+#brief .topics{padding:clamp(35px,6vh,84px) 0}
+#brief h2{font:400 clamp(50px,min(6.6vw,9vh),100px)/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:0;margin:10px 0 4vh}
+#brief .topic button{font-size:clamp(20px,1.8vw,34px);padding:clamp(12px,1.6vh,22px) 0}
+#brief .topic p{font-size:clamp(16px,1.18vw,22px);color:#dfdfdf}
+#brief .briefContact{margin-top:14px}
+#brief small,#brief .topic a,#brief .briefContact{color:#ffc398}
+.face .photo img{width:184%;left:-36%;top:0}
+.graphic{background:radial-gradient(ellipse at 70% 45%,color-mix(in srgb,currentColor 18%,#08080a),#09090d 84%)}
+.graphic svg{height:100%;width:100%}
+.project:hover .graphic svg{filter:brightness(1.2)}
+footer#contact{min-height:73svh;background:radial-gradient(ellipse at 80% 105%,#8b251a,transparent 64%),#0b0809}
+#contact p{max-width:38em}
+#contact h2,#work>h2,#education>h2,#lead h2,.practice h2,#skills h2,#about h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.08;letter-spacing:-.012em;text-transform:uppercase}
+#skills details,#supraja,#work,#education,#credentials{scroll-margin-top:20px}
+@media(max-width:760px){
+ #brief{grid-template-columns:1fr;gap:0;padding:0}
+ .duskFilm{position:relative;height:46svh;min-height:310px}
+ .duskFilm video{object-fit:contain;mask-image:linear-gradient(transparent,#000 6%,#000 74%,transparent),linear-gradient(90deg,transparent 4%,#000 34%,#000 66%,transparent 96%);mask-composite:intersect}
+ #brief .topics{padding:0 var(--pad) 56px}
+ #brief h2{margin-bottom:22px}
+ .topic button{min-height:50px}
+}
+@media(min-width:1100px){.duskFilm video{object-fit:contain;mask-image:linear-gradient(90deg,transparent,#000 24%,#000 70%,transparent)}}
+@media(max-height:610px) and (min-width:761px){.duskFilm video{object-fit:contain}}

@@ -9,14 +9,15 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   build: {
     target: 'es2020',
+    copyPublicDir:false,
     // Résumé PDFs live in /public and are copied verbatim — never inlined.
     assetsInlineLimit: 4096,
     rollupOptions: {
       output: {
-        // Three.js and Framer Motion are large and change rarely — giving them
-        // their own chunks keeps the app bundle small and cacheable.
+        // Framer Motion changes rarely. Giving it
+        // a separate chunk keeps the app bundle small and cacheable.
         manualChunks: {
-          three: ['three'],
+
           motion: ['framer-motion'],
         },
       },
