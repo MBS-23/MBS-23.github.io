@@ -12,12 +12,33 @@ export type CredentialKind = 'certification' | 'training' | 'programme' | 'recog
 
 export const CREDENTIAL_GROUPS: { kind: CredentialKind; label: string; note: string }[] = [
   { kind: 'certification', label: 'Certifications', note: 'Passed exams with an issuer and a validity date' },
+  { kind: 'programme', label: 'Internships', note: 'Internships and government programmes completed' },
   { kind: 'training', label: 'Training programmes', note: 'Structured courses completed — training, not employment' },
-  { kind: 'programme', label: 'Programme certificates', note: 'Internships and government programmes completed' },
   { kind: 'recognition', label: 'Recognition', note: 'Awarded for performance, not attendance' },
 ]
 
+export const documents = {
+  skills: 'https://drive.google.com/drive/folders/1rk6esD11VnLoDVBtCqw1jFn3y6UpjO4N?usp=sharing',
+  huebits: 'https://drive.google.com/drive/folders/1fCG2uEhRNSUzFdrhf8D8ecCI6jP8IxIp?usp=sharing',
+  supraja: 'https://drive.google.com/drive/folders/1q4jsidWDaris4G69BIvNAljN5kh7oS0r?usp=drive_link',
+  cothon: 'https://drive.google.com/drive/folders/1aPAo4HAeN1GuZYdzf_2tTuvxdvGGOyo8?usp=sharing',
+  aimer: 'https://drive.google.com/drive/folders/1rLC3uSfb-3QkwctziFKf9hXHK6-Qvv9I?usp=sharing',
+  foundations: 'https://drive.google.com/file/d/1AFaBCRQdYaMLtHEXnfTL-apDqROr5iAz/view?usp=drive_link',
+  vector: 'https://drive.google.com/file/d/1G5l-6v9a0Px1vDeGb3nRCIvTsfXn2DSj/view?usp=drive_link',
+} as const
+
+export const internshipFolders: Partial<Record<string, keyof typeof documents>> = {
+  skillsuprise: 'skills',
+  huebits: 'huebits',
+  'supraja-advanced': 'supraja',
+  'supraja-vapt': 'supraja',
+  cothon: 'cothon',
+  'aimer-dl': 'aimer',
+  'aimer-apsche': 'aimer',
+}
+
 export interface Certification {
+  document?: keyof typeof documents
   title: string
   issuer: string
   meta: string | null
@@ -28,6 +49,7 @@ export interface Certification {
 export const certifications: Certification[] = [
   {
     title: 'Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate',
+    document: 'foundations',
     issuer: 'Oracle',
     meta: 'Valid until 30 October 2027',
     kind: 'certification',
@@ -35,6 +57,7 @@ export const certifications: Certification[] = [
   },
   {
     title: 'Oracle AI Vector Search Certified Professional',
+    document: 'vector',
     issuer: 'Oracle',
     meta: 'Valid until 30 October 2027',
     kind: 'certification',
@@ -55,9 +78,42 @@ export const certifications: Certification[] = [
     energy: 'safe',
   },
   {
-    title: 'Certificate of Internship — GenAI',
+    title: 'Cyber Security Analyst Intern',
+    issuer: 'Skills Uprise Spectranox',
+    meta: 'Feb – Aug 2026',
+    document: 'skills',
+    kind: 'programme',
+    energy: 'cyber',
+  },
+  {
+    title: 'Generative AI Intern · OmniAI Cloud',
     issuer: 'Huebits Tech Pvt. Ltd.',
-    meta: '01 Jan — 31 Mar 2026 · certificate available on request',
+    meta: 'Jan – Mar 2026',
+    document: 'huebits',
+    kind: 'programme',
+    energy: 'ai',
+  },
+  {
+    title: 'Web application security internships and recommendation letters',
+    issuer: 'Supraja Technologies',
+    meta: 'May – Jul 2025 and Sep 2025 – Jan 2026',
+    document: 'supraja',
+    kind: 'programme',
+    energy: 'cyber',
+  },
+  {
+    title: 'AI and Machine Learning Intern · ClauseLensAI',
+    issuer: 'Cothon Solutions',
+    meta: 'May – Jul 2025',
+    document: 'cothon',
+    kind: 'programme',
+    energy: 'ai',
+  },
+  {
+    title: 'Artificial intelligence and deep learning internships',
+    issuer: 'AIMER Society',
+    meta: '2024 and 2025',
+    document: 'aimer',
     kind: 'programme',
     energy: 'ai',
   },

@@ -1,0 +1,30 @@
+#skills .credentialResume { margin: 0 0 2rem }
+#skills .credentialResume + .dossier { animation: none }
+.dossier .entry {
+  grid-template-columns: minmax(0,1fr) minmax(0,1.35fr) minmax(0,.85fr) 144px;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+.entry .proofLink {
+  display: inline-flex;
+  align-items: center;
+  justify-self: end;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  width: 140px;
+  border: 1px solid #ffad8466;
+  border-radius: 99px;
+  color: #ffcca9;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: color .2s, background-color .2s;
+}
+.entry .proofLink:is(:hover,:focus-visible) { color: #170d07; background: #ffcca9 }
+.entry .proofLink:focus-visible { outline: 2px solid white; outline-offset: 4px }
+@media (max-width: 800px) {
+  .dossier .entry { grid-template-columns: 1fr; gap: 7px }
+  .entry .proofLink { justify-self: start; margin-top: 6px }
+}

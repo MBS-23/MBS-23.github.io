@@ -76,7 +76,9 @@ function ChapterPage({index}:{index:number}){
  {id==='projects'&&<Work/>}
  {id==='timeline'&&<Background page="timeline"/>}
  {id==='skills'&&<><ToolDeck/><section id="skills"><small>Languages, frameworks and platforms</small><h2>Skills by field</h2><Details page={id}/></section></>}
- {id==='credentials'&&<section id="skills"><Details page={id}/></section>}
+ {id==='credentials'&&<section id="skills">
+ <a href="/Sunil-Podugu.pdf" download className="pill credentialResume">Download résumé <Download size={16}/></a>
+ <Details page={id}/></section>}
  {id==='veltrax'&&
  <section id="lead"><small>CEO · Student mentorship</small><h2>From idea to prototype</h2>
  <p>I lead a team that mentors final-year students through software, AI and hardware projects. We help students turn their own ideas into working prototypes, test them and prepare for their viva.</p>
@@ -95,6 +97,6 @@ export default function App(){
  <footer id="contact"><small>Open for freelance projects and full-time roles</small><h2>Let’s work.</h2>
  <p>Hiring a fresher? I’d love to work on production systems, learn from experienced teammates and take responsibility for real user issues. I’m also available for freelance API, dashboard and AI projects.</p>
  <a href="mailto:bvvsedu@gmail.com">bvvsedu@gmail.com ↗</a>
- <nav><a href={github}>GitHub</a><a href={linkedin}>LinkedIn</a><a href="#brief">In brief</a><a href="#home">Back to top ↑</a></nav>
+ <nav><a href="/Sunil-Podugu.pdf" download>Résumé ↓</a><a href={github}>GitHub</a><a href={linkedin}>LinkedIn</a><a href="#brief">In brief</a><a href="#home">Back to top ↑</a></nav>
  </footer></main>
 }

@@ -1,5 +1,7 @@
 import {landing} from './pages'
-import {certifications,CREDENTIAL_GROUPS} from './data/credentials'
+import {certifications,CREDENTIAL_GROUPS,documents,internshipFolders} from './data/credentials'
+import {ArrowUpRight} from 'lucide-react'
+import './documents.css'
 import {motion,useReducedMotion,useScroll,useTransform} from 'framer-motion'
 import {useRef} from 'react'
 import {experience} from './data/experience'
@@ -64,12 +66,24 @@ export function Practice(){
  <div className="steps">{cycle.map(([title,desc],i)=><motion.div key={title} initial={reduce?false:{opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{duration:.45,delay:i*.1}}><small>0{i+1}</small><h3>{title}</h3><p>{desc}</p></motion.div>)}</div>
  </section>
 }
+function ProofLink({doc,name}:{doc?:keyof typeof documents;name:string}){
+ if(!doc)return null
+ const label=doc==='foundations'||doc==='vector'?'Certificate':'Documents'
+ return <a className="proofLink" href={documents[doc]} target="_blank" rel="noopener noreferrer"
+   aria-label={label+' for '+name+' (opens in a new tab)'}>{label} <ArrowUpRight size={16} aria-hidden="true"/></a>
+}
 export function Details({page}:{page:string}){
  return <div className="dossier">
- {page==='experience'&&<details open id="internships"><summary>Internships &amp; training</summary>{experience.map(({org,title,period,id})=><div className="entry" key={id}><b>{org}</b><span>{title}</span><small>{period}</small></div>)}</details>}
+ {page==='experience'&&<details open id="internships"><summary>Internships &amp; training</summary>
+ {experience.map(({org,title,period,id})=><div className="entry" key={id}>
+ <b>{org}</b><span>{title}</span><small>{period}</small>
+ <ProofLink doc={internshipFolders[id]} name={org+' – '+title}/>
+ </div>)}</details>}
  {page==='credentials'&&CREDENTIAL_GROUPS.map(({kind,label})=><details open key={kind}><summary>{label}</summary>
- {certifications.filter(item=>item.kind===kind).map(({title,issuer,meta})=>
- <div className="entry" key={title}><b>{issuer}</b><span>{title}</span><small>{meta}</small></div>)}
+ {certifications.filter(item=>item.kind===kind).map(({title,issuer,meta,document:doc})=>
+ <div className="entry" key={title}><b>{issuer}</b><span>{title}</span><small>{meta}</small>
+ <ProofLink doc={doc} name={issuer+' – '+title}/>
+ </div>)}
  </details>)}
  {page==='skills'&&skillGroups.map(([name,skills,other])=><details key={name} open><summary>{name}</summary><p>{skills}</p><p>{other}</p></details>)}
  </div>
